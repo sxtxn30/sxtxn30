@@ -10,7 +10,7 @@
 
 ---
 
-# 🇬🇧 English
+# EN English
 
 ## About Me
 
